@@ -18,3 +18,4 @@ sudo java -jar slave.jar -jnlpUrl http://<yourserver>/jenkins/computer/cloud-dev
 secret <secret> &
 
 * Create new network rules for your cloud VM to allow jenkins port
+* Be sure to create VM with proper API permissions

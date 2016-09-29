@@ -12,5 +12,5 @@ sudo apt-get install python-mysqldb
 sudo apt-get install python-numpy
 sudo apt-get install python-pandas
 
-sudo java -jar slave.jar -jnlpUrl http://yourserver/jenkins/computer/cloud-dev-python/slave-agent.jnlp -
-secret 5851991da00a8ae178d7581abfa4ce29cc1231a758450d85eec204100d1ba425 &
+sudo java -jar slave.jar -jnlpUrl http://<yourserver>/jenkins/computer/cloud-dev-python/slave-agent.jnlp -
+secret <secret> &
